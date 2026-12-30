@@ -5,7 +5,7 @@
 ```text
 Backend and distributed engineer. Professionally suspicious of the network.
 
-Collabs, job offers, and strong opinions about eventual consistency are all welcome.
+Collabs, job offers, and strong opinions are all welcome.
 ```
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0e76a8?style=for-the-badge)](https://www.linkedin.com/in/akash-rb/)
@@ -62,5 +62,3 @@ runs_on:     [AWS (EC2, S3), GCP, Azure]
 You    ->  "Hello!" / "Let's build something" / "You're hired"
 Akash  ->  200 OK
 ```
-
-Collabs, job offers, and strong opinions about eventual consistency are all welcome.
